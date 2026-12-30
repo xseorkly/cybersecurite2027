@@ -1,5 +1,9 @@
 # Formation cybersécurité — journal des modifications
 
+## 30 décembre 2026 — afficher le mot de passe saisi
+
+- Administration : un petit œil dans les champs de mot de passe (connexion et changement de mot de passe) permet de voir ce que l'on tape ; le mot de passe est de nouveau masqué à la validation.
+
 ## 25 décembre 2026 — plusieurs formateurs administrateurs
 
 - Administration : liste des formateurs ayant accès (dernière connexion), ajout d'un formateur avec un mot de passe provisoire (générateur intégré), nouveau mot de passe provisoire, retrait d'un accès. Chaque formateur remplace ensuite son mot de passe lui-même.
